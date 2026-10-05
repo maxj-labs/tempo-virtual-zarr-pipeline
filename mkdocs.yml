@@ -11,6 +11,7 @@ nav:
     - "The virtual stores": "reference/stores.md"
     - "Quickstart: in AWS us-west-2": "examples/quickstart.ipynb"
     - "Quickstart: from anywhere": "examples/quickstart-https.ipynb"
+    - "Opening the stores with URL pipelines": "examples/url-pipelines.ipynb"
   - "How it works":
     - "Architecture": "reference/architecture.md"
     - "The pipeline": "reference/pipeline.md"
